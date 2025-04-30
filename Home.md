@@ -10,3 +10,4 @@ Here, you will find detailed instructions for initial set up and troubleshooting
 * [Resources & Documentation Links for Tools Used](https://github.com/ao994/FireFlightProject/wiki/Resources-&-Documentation-Links-for-Tools-Used)
 * [Running the Website Locally](https://github.com/ao994/FireFlightProject/wiki/Running-the-Server-Locally)
 * [Uploading Data & Manually Generating Maps](https://github.com/ao994/FireFlightProject/wiki/Uploading-Data-&-Manually-Generating-Maps)
+* [Troubleshooting](https://github.com/ao994/FireFlightProject/wiki/Troubleshooting)
