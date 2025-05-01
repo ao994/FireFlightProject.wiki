@@ -30,7 +30,7 @@
 2. Run the following command in the terminal(with virtual environment active):  
 `python manage.py generate_enchanted_circle_map_all`  
 ![interactive map generation](https://github.com/user-attachments/assets/bb2ab9ad-455d-4856-98bf-800ef6e34a8b)
-3. This will create a web-embedded map that can be included in your website. This is a one-time setup that will allow the map to display bird species data dynamically.
+3. This will create a web-embedded map that is included in the FireFlight application Map page. This is a one-time setup that will allow the application to display the raster generated from all bird species data in an interactive mapping module.
 4. After the initial map is generated, the map will automatically refresh when the site is accessed.
 
 ## Adjusting Data Interpolation with Gaussian Smoothing
