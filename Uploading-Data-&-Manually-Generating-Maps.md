@@ -34,8 +34,8 @@ In the FireFlight folder (the main folder), using the terminal/PowerShell/comman
 'generate_enchanted_circle_map.py (Sigma value is on line 187)'
 2. Locate the Sigma value in both files.
 3. Modify the Sigma value to adjust the Gaussian smoothing effect:
-a. Increase the value to enhance the smoothing effect, making the data points more spread out.
-b. Decrease the value to reduce smoothing, making the data points more concentrated.
-c. Set the Sigma value to 0 to remove the smoothing effect completely.
+- Increase the value to enhance the smoothing effect, making the data points more spread out.
+- Decrease the value to reduce smoothing, making the data points more concentrated.
+- Set the Sigma value to 0 to remove the smoothing effect completely.
 4. Save the changes and rerun the map generation command to see the new effect applied.
 These changes allow you to control the smoothness and appearance of the heatmap, adjusting how the bird species data is represented visually.
