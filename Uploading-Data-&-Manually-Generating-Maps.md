@@ -1,6 +1,6 @@
-#Editing Uploading Data & Manually Generating Maps
+# Editing Uploading Data & Manually Generating Maps
 
-##Populate the Database with Data From CSV File
+## Populate the Database with Data From CSV File
 
 In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
 1. Ensure the CSV file containing the posterior median, bird species, and grid data is placed in a known directory.
