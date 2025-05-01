@@ -39,7 +39,8 @@ In the FireFlight folder (the main folder), using the terminal/PowerShell/comman
 1. Open the files responsible for map generation in the map_app/management/commands/ directory:
 - `generate_enchanted_circle_map_all.py (Sigma value is on line 160)` and 
 - `generate_enchanted_circle_map.py (Sigma value is on line 187)`
-2. Locate the Sigma value in both files.
+2. Locate the Sigma value in both files.  
+![gaussian smoothing](https://github.com/user-attachments/assets/8e47dce2-d992-44d2-931b-f7d6ba28bd2b)
 3. Modify the Sigma value to adjust the Gaussian smoothing effect:
 - Increase the value to enhance the smoothing effect, blending points into larger masses.
 - Decrease the value to reduce smoothing, making the data points more spread out and individualized.
