@@ -2,7 +2,9 @@
 
 Our clients, the USDA Forest Service, have developed a predictive model capable of taking current bird presence data in a wilderness area, and using it to predict the future bird presence in various grid areas within that wilderness. However, this creates an immense amount of data that is difficult to sort through and use efficiently for research and such.
 
-## What does FireFlight seek to do?
+<br>
+
+# What does FireFlight seek to do?
 
 The FireFlight team was tasked with finding a **user friendly way to easily view and export the predicted bird presence data** in a particular area.
 
