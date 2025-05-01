@@ -1,7 +1,7 @@
 # Prerequisites
-1. Make sure you have followed the instructions for [Local hosting set up instructions](https://github.com/ao994/FireFlightProject/wiki/Local-hosting-set-up-instructions).
+1. Make sure you have followed the instructions for [Local hosting set up instructions](https://github.com/ao994/FireFlightProject/wiki/Local-hosting-set-up-instructions)
 2. Ensure your virtual environment is active by referencing step 3 of [Setting up Python Virtual Environment](https://github.com/ao994/FireFlightProject/wiki/Local-hosting-set-up-instructions#setting-up-python-virtual-environment)
-3. Make sure the server is running by following the instructions for [Running the Server Locally](https://github.com/ao994/FireFlightProject/wiki/Running-the-Server-Locally).
+3. Make sure the server is running by following the instructions for [Running the Server Locally](https://github.com/ao994/FireFlightProject/wiki/Running-the-Server-Locally)
 
 ***
 
