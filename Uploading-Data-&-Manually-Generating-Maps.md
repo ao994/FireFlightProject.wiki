@@ -21,7 +21,7 @@
 1. Make sure that the data has already been populated in the database from the [Populate the Database](https://github.com/ao994/FireFlightProject/wiki/Uploading-Data-&-Manually-Generating-Maps#populate-the-database-with-data-from-csv-file) step.
 2. Run the following command in the terminal(with virtual environment active) to generate the initial heatmap raster:
 `python manage.py create_heatmap_all`   
-This will result in the following output:
+This will result in the following output:  
 ![heatmap generation](https://github.com/user-attachments/assets/b45d1a71-7a47-4a7f-84c5-96b2b9932656)
 
 
