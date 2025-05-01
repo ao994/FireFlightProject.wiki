@@ -14,7 +14,7 @@ In the FireFlight folder (the main folder), using the terminal/PowerShell/comman
 In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
 1. Make sure that the data has already been populated in the database (from the previous step).
 2. Run the following command to generate the initial heatmap raster:
-'python manage.py create_heatmap_all'
+`python manage.py create_heatmap_all`
 3. This will create a raster file visualizing the likelihood of bird species presence. This step is only required once; future map generations will use the existing heatmap.
 4. If you want to regenerate the heatmap at any point, simply rerun this command.
 
@@ -22,7 +22,7 @@ In the FireFlight folder (the main folder), using the terminal/PowerShell/comman
 In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
 1. Make sure that the heatmap raster has already been generated (from the previous step).
 2. Run the following command to generate the initial interactive map:
-'python manage.py generate_enchanted_circle_map_all'
+`python manage.py generate_enchanted_circle_map_all`
 3. This will create a web-embedded map that can be included in your website. This is a one-time setup that will allow the map to display bird species data dynamically.
 4. After the initial map is generated, the map will automatically refresh when the site is accessed.
 
@@ -30,8 +30,8 @@ In the FireFlight folder (the main folder), using the terminal/PowerShell/comman
 In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
 
 1. Open the files responsible for map generation in the map_app/management/commands/ directory:
-'generate_enchanted_circle_map_all.py (Sigma value is on line 160)'
-'generate_enchanted_circle_map.py (Sigma value is on line 187)'
+`generate_enchanted_circle_map_all.py (Sigma value is on line 160)` and 
+`generate_enchanted_circle_map.py (Sigma value is on line 187)`
 2. Locate the Sigma value in both files.
 3. Modify the Sigma value to adjust the Gaussian smoothing effect:
 - Increase the value to enhance the smoothing effect, making the data points more spread out.
