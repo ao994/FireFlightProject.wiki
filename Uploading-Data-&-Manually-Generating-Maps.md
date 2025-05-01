@@ -34,7 +34,7 @@
 4. After the initial map is generated, the map will automatically refresh when the site is accessed.
 
 ## Adjusting Data Interpolation with Gaussian Smoothing
-1. Open the files responsible for map generation in the map_app/management/commands/ directory:
+1. Open the files responsible for map generation in the `map_app/management/commands/ directory`:
 - `generate_enchanted_circle_map_all.py (Sigma value is on line 160)` and 
 - `generate_enchanted_circle_map.py (Sigma value is on line 187)`
 2. Locate the Sigma value in both files.  
