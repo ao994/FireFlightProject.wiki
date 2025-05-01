@@ -34,8 +34,6 @@
 4. After the initial map is generated, the map will automatically refresh when the site is accessed.
 
 ## Adjusting Data Interpolation with Gaussian Smoothing
-In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
-
 1. Open the files responsible for map generation in the map_app/management/commands/ directory:
 - `generate_enchanted_circle_map_all.py (Sigma value is on line 160)` and 
 - `generate_enchanted_circle_map.py (Sigma value is on line 187)`
