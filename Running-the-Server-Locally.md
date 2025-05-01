@@ -11,5 +11,5 @@
 ![run server](https://github.com/user-attachments/assets/d944dcb0-795e-4434-aff3-bdfb747fccaa)
 2. The FireFlight application can now be accessed at [http://127.0.0.1:8000/](http://127.0.0.1:8000/) in your internet browser.
 3. To make the server stop running, press the following keys on your keyboard while in the terminal running the server:
-- Windows users: 'CTRL + C'
-- Mac users: 'Cmd + C'
+- Windows users: `CTRL + C`
+- Mac users: `Cmd + C`
