@@ -1,32 +1,41 @@
-# IN PROGRESS NEED TO FINISH
-## all i did was copy/paste from the document, please edit to make in depth instructions (see the setting up for local hosting page for reference). - Alyssa
+#Editing Uploading Data & Manually Generating Maps
 
-2.1 Populate the Database with Data From CSV File
+##Populate the Database with Data From CSV File
 
-Run the Following Custom Django Command to Populate the Database:
-This command will automatically detect and load the posterior median, bird species, and grid data from CSV file into the database. You only need to run this command when uploading new data to the database.
+In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
+1. Ensure the CSV file containing the posterior median, bird species, and grid data is placed in a known directory.
+2. Run the following command to populate the database with the data:
+'python manage.py populate'
+3. This command will automatically detect and load the data into your database. It may take some time, depending on the size of your CSV file.
+4. You only need to run this command when uploading new data. Once the data is in the database, future updates will be handled automatically when visiting the site.
 
-python manage.py populate <insert name of CSV file>
-2.2 Create the Initial Heatmap Raster 
+# Create the Initial Heatmap Raster
 
-Run the Following Custom Django Command to Generate the First Heatmap:
-This command will generate the raster heatmap for use in map generation. You only need to run this command the first time you are running the project. Otherwise, it will run automatically when visiting the site.
- 
-python manage.py create_heatmap_all
+In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
+1. Make sure that the data has already been populated in the database (from the previous step).
+2. Run the following command to generate the initial heatmap raster:
+'python manage.py create_heatmap_all'
+3. This will create a raster file visualizing the likelihood of bird species presence. This step is only required once; future map generations will use the existing heatmap.
+4. If you want to regenerate the heatmap at any point, simply rerun this command.
 
-2.3 Generate Initial Interactive Map
-Run the Following Custom Django Command to Generate the First Web-Embedded Map:
-This command will generate the web-embedded map. You only need to run this command the first time you are running the project. Otherwise, it will run automatically when visiting the site.
- 
-python manage.py generate_enchanted_circle_map_all
+# Generate the Initial Interactive Map
+In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
+1. Make sure that the heatmap raster has already been generated (from the previous step).
+2. Run the following command to generate the initial interactive map:
+'python manage.py generate_enchanted_circle_map_all'
+3. This will create a web-embedded map that can be included in your website. This is a one-time setup that will allow the map to display bird species data dynamically.
+4. After the initial map is generated, the map will automatically refresh when the site is accessed.
 
-2.4 Adjusting Data Interpolation
+# Adjusting Data Interpolation with Gaussian Smoothing
+In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
 
-Adjust the Sigma Value in Gaussian Smoothing:
-You will need to update this value in both commands, located in the map_app/management/commands/ directory. Increasing this value increases the Gaussian smoothing effect, and decreasing this value decreases the Gaussian smoothing effect. To remove the effect entirely, set the value to 0.
-
-generate_enchanted_circle_map_all.py
-Sigma value found on line 160
-
-generate_enchanted_circle_map.py
-			Sigma value found on line 187
+1. Open the files responsible for map generation in the map_app/management/commands/ directory:
+'generate_enchanted_circle_map_all.py (Sigma value is on line 160)'
+'generate_enchanted_circle_map.py (Sigma value is on line 187)'
+2. Locate the Sigma value in both files.
+3. Modify the Sigma value to adjust the Gaussian smoothing effect:
+a. Increase the value to enhance the smoothing effect, making the data points more spread out.
+b. Decrease the value to reduce smoothing, making the data points more concentrated.
+c. Set the Sigma value to 0 to remove the smoothing effect completely.
+4. Save the changes and rerun the map generation command to see the new effect applied.
+These changes allow you to control the smoothness and appearance of the heatmap, adjusting how the bird species data is represented visually.
