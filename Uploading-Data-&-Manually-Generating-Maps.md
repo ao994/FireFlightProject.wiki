@@ -19,9 +19,9 @@
 ## Create the Initial Heatmap Raster
 
 1. Make sure that the data has already been populated in the database from the [Populate the Database](https://github.com/ao994/FireFlightProject/wiki/Uploading-Data-&-Manually-Generating-Maps#populate-the-database-with-data-from-csv-file) step.
-2. Run the following command in the terminal(with virtual environment active):
+2. Run the following command in the terminal(with virtual environment active):  
 `python manage.py create_heatmap_all`  
-![heatmap generation](https://github.com/user-attachments/assets/b45d1a71-7a47-4a7f-84c5-96b2b9932656)
+![heatmap generation](https://github.com/user-attachments/assets/c703ae9c-df50-4895-b648-af8ab7f7b9f2)
 3. This will create a raster file visualizing the likelihood of bird species presence. This step is only required once; future map generations will use the existing heatmap.
 4. If you want to regenerate the heatmap at any point, simply re-run this command.
 
