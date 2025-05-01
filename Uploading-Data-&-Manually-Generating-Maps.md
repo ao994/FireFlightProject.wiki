@@ -20,14 +20,10 @@
 
 1. Make sure that the data has already been populated in the database from the [Populate the Database](https://github.com/ao994/FireFlightProject/wiki/Uploading-Data-&-Manually-Generating-Maps#populate-the-database-with-data-from-csv-file) step.
 2. Run the following command in the terminal(with virtual environment active) to generate the initial heatmap raster:
-`python manage.py create_heatmap_all`   
-This will result in the following output:  
+`python manage.py create_heatmap_all`  
 ![heatmap generation](https://github.com/user-attachments/assets/b45d1a71-7a47-4a7f-84c5-96b2b9932656)
-
-
 3. This will create a raster file visualizing the likelihood of bird species presence. This step is only required once; future map generations will use the existing heatmap.
 4. If you want to regenerate the heatmap at any point, simply re-run this command.
-
 ## Generate the Initial Interactive Map
 In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
 1. Make sure that the heatmap raster has already been generated (from the previous step).
