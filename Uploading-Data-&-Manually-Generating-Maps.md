@@ -1,6 +1,6 @@
 # Prerequisites
 1. Make sure you have followed the instructions for [Local hosting set up instructions](https://github.com/ao994/FireFlightProject/wiki/Local-hosting-set-up-instructions)
-3. Navigate in command line, powershell, or bash to the main folder of FireFlight repository on your local machine
+3. Navigate in the command line, PowerShell, or Bash to the main folder of FireFlight repository on your local machine
 4. Ensure your virtual environment is active by referencing step 3 of [Setting up Python Virtual Environment](https://github.com/ao994/FireFlightProject/wiki/Local-hosting-set-up-instructions#setting-up-python-virtual-environment)
 5. Make sure the server is running by following the instructions for [Running the Server Locally](https://github.com/ao994/FireFlightProject/wiki/Running-the-Server-Locally)
 
@@ -10,17 +10,15 @@
 
 ## Populate the Database with Data From CSV File
 
-In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
 1. Ensure the CSV file containing the posterior median, bird species, and grid data is placed in a known directory such as `Downloads\data.csv`.
-2. Run the following command to populate the database with the data:
+2. Run the following command in the terminal to populate the MySQL database with data from your chosen CSV file:
 `python manage.py populate <NAME OF CSV FILE>`
 3. This command will automatically detect and load the data into your database. It may take some time, depending on the size of your CSV file.
 4. You only need to run this command when uploading new data. Once the data is in the database, future updates will be handled automatically when visiting the site.
 
 ## Create the Initial Heatmap Raster
 
-In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
-1. Make sure that the data has already been populated in the database (from the previous step).
+1. Make sure that the data has already been populated in the database from the [Populate the Database with Data From CSV File](https://github.com/ao994/FireFlightProject/wiki/Uploading-Data-&-Manually-Generating-Maps#populate-the-database-with-data-from-csv-file) step.
 2. Run the following command to generate the initial heatmap raster:
 `python manage.py create_heatmap_all`
 3. This will create a raster file visualizing the likelihood of bird species presence. This step is only required once; future map generations will use the existing heatmap.
