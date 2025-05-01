@@ -10,8 +10,8 @@
 
 ## Populate the Database with Data From CSV File
 
-1. Ensure the CSV file containing the posterior median, bird species, and grid data is placed in a known directory such as `Downloads\data.csv`.
-2. Run the following command in the terminal to populate the MySQL database with data from your chosen CSV file:
+1. Ensure the CSV file containing the posterior median, bird species, and grid data is placed in a known directory such as `Downloads\data.csv`, noting the file's full path.
+2. Run the following command in the terminal(with virtual environment active) to populate the MySQL database with data from your chosen CSV file:
 `python manage.py populate <NAME OF CSV FILE>`
 3. This command will automatically detect and load the data into your database. It may take some time, depending on the size of your CSV file.
 4. You only need to run this command when uploading new data. Once the data is in the database, future updates will be handled automatically when visiting the site.
