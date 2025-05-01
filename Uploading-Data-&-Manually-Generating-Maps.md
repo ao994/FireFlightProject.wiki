@@ -3,7 +3,7 @@
 ## Populate the Database with Data From CSV File
 
 In the FireFlight folder (the main folder), using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it). Once the virtual environment is active, follow these steps:
-1. Ensure the CSV file containing the posterior median, bird species, and grid data is placed in a known directory.
+1. Ensure the CSV file containing the posterior median, bird species, and grid data is placed in a known directory such as `Downloads\data.csv`.
 2. Run the following command to populate the database with the data:
 `python manage.py populate <NAME OF CSV FILE>`
 3. This command will automatically detect and load the data into your database. It may take some time, depending on the size of your CSV file.
