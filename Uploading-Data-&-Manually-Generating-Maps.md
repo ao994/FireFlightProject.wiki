@@ -1,4 +1,10 @@
-# Editing Uploading Data & Manually Generating Maps
+# Prerequisites
+1. Make sure you have followed the instructions for [Local hosting set up instructions](https://github.com/ao994/FireFlightProject/wiki/Local-hosting-set-up-instructions).
+2. Ensure the server is running by following the instructions for [Running the Server Locally](https://github.com/ao994/FireFlightProject/wiki/Running-the-Server-Locally).
+
+***
+
+# Instructions
 
 ## Populate the Database with Data From CSV File
 
