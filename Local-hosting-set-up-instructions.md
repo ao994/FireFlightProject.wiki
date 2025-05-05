@@ -63,7 +63,7 @@
 ## Setting up Django with the database
 More information on Django migrations can be found [here](https://docs.djangoproject.com/en/5.2/topics/migrations/).
 1. In the FireFlight folder (the main folder) using the terminal/PowerShell/command line, activate your virtual environment if it is not already activated (see "Setting up Python Virtual Environment" Step 3 for the command to activate it).
-2. Run the following command: `python manage.py makemigrations`. This will create the migrations to be applied in the next step.
+2. Run the following command: `python manage.py makemigrations map_app`. This will create the migrations to be applied in the next step.
 3. Run the following command: `python manage.py migrate`. This will apply the migrations previously created to the project and database.
 
 ## Creating a Django superuser
