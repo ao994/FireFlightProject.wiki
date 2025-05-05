@@ -54,3 +54,7 @@
 # Filtering Not Shown in Exported CSV:
 
 ### Did you press the update button below the map before exporting the data?
+
+# settings.py Not Being Found:
+
+### Make sure there is copy of settings.py in both the main FireFlight folder, and within the mysite folder.
