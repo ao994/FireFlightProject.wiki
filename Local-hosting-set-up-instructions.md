@@ -10,11 +10,12 @@
 2. Two essential files must be sent individually to the user for security reasons. These files are:
     1. `settings.py`: This file, when received, should be placed in the directory named `mysite`.
       
-       <img src='https://github.com/user-attachments/assets/66a1c6fb-a5b2-4de0-887c-8790541d9608' alt-text="Screenshot of the directory mysite, with the file settings.py highlighted." width=50%>
+       <img src='https://github.com/user-attachments/assets/28f72973-cfcb-45f3-9784-5bf228bd74d5' alt-text="Screenshot of the directory mysite, with the file settings.py highlighted." width=50%>
+
 
     2. `enchanted_circle_map.html`: This file, when received, should be placed in the directory named `templates`. The file path for `templates` is: `map_app/templates`.
 
-       <img src='https://github.com/user-attachments/assets/bf2e2a20-13a5-4014-87ed-a5c2af1da2ca' alt-text="Screenshot of the directory templates, with the file enchanted_circle_map.html highlighted." width=50%>
+       <img src='https://github.com/user-attachments/assets/83fad45c-e787-46ba-be99-41b0c4755961' alt-text="Screenshot of the directory templates, with the file enchanted_circle_map.html highlighted." width=50%>
 
 ## Setting up Python Virtual Environment
 1. In the FireFlight folder (the main folder) using the terminal/PowerShell/command line, create a Python Virtual Environment (venv) folder named '.venv'. This requires proper installation of Python.
