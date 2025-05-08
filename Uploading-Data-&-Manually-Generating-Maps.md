@@ -1,7 +1,7 @@
 # Prerequisites
 1. Make sure you have followed the instructions for [Local hosting set up](https://github.com/ao994/FireFlightProject/wiki/Local-hosting-set-up-instructions)
 2. Navigate in the command line, PowerShell, or Bash to the main folder of the FireFlight repository on your local machine
-3. Ensure your virtual environment is active by referencing step 3 of [Setting up Python Virtual Environment](https://github.com/ao994/FireFlightProject/wiki/Local-hosting-set-up-instructions#setting-up-python-virtual-environment)
+3. Ensure your virtual environment is active by referencing step 2 of [Setting up Python Virtual Environment](https://github.com/ao994/FireFlightProject/wiki/Local-hosting-set-up-instructions#setting-up-python-virtual-environment)
 
 ***
 
