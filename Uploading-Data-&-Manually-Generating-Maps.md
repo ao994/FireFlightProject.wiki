@@ -34,7 +34,7 @@ Note: You only need to run this command when uploading new data. Once the data i
 3. This will create a web-embedded map that is included in the FireFlight application Map page. This is a one-time setup that will allow the application to display the raster generated from all bird species data in an interactive mapping module.
 4. After the initial map is generated, the map will automatically refresh when the site is accessed.
 
-## Adjusting Data Interpolation with Gaussian Smoothing
+## Optional: Adjusting Data Interpolation with Gaussian Smoothing
 1. Open the files responsible for map generation in the `map_app/management/commands/ directory`:
    - `generate_enchanted_circle_map_all.py (Sigma value is on line 160)` and 
    - `generate_enchanted_circle_map.py (Sigma value is on line 187)`
