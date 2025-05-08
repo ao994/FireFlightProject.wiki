@@ -36,13 +36,13 @@ Note: You only need to run this command when uploading new data. Once the data i
 
 ## Adjusting Data Interpolation with Gaussian Smoothing
 1. Open the files responsible for map generation in the `map_app/management/commands/ directory`:
-- `generate_enchanted_circle_map_all.py (Sigma value is on line 160)` and 
-- `generate_enchanted_circle_map.py (Sigma value is on line 187)`
+   - `generate_enchanted_circle_map_all.py (Sigma value is on line 160)` and 
+   - `generate_enchanted_circle_map.py (Sigma value is on line 187)`
 2. Locate the Sigma value in both files.  
 ![gaussian smoothing](https://github.com/user-attachments/assets/8e47dce2-d992-44d2-931b-f7d6ba28bd2b)
 3. Modify the Sigma value to adjust the Gaussian smoothing effect:
-- Increase the value to enhance the smoothing effect, blending points into larger masses.
-- Decrease the value to reduce smoothing, making the data points more spread out and individualized.
-- Set the Sigma value to 0 to remove the smoothing effect completely.
+   - Increase the value to enhance the smoothing effect, blending points into larger masses.
+   - Decrease the value to reduce smoothing, making the data points more spread out and individualized.
+   - Set the Sigma value to 0 to remove the smoothing effect completely.
 4. Save the changes and rerun the map generation command to see the new effect applied.
 These changes allow you to control the smoothness and appearance of the heatmap, adjusting how the bird species data is represented visually.
