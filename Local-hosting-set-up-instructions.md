@@ -1,5 +1,5 @@
 # Prerequisites
-1. Make sure you have python installed on your computer. (Instructions for installing found [here](https://wiki.python.org/moin/BeginnersGuide/Download).)
+1. Make sure you have Python installed on your computer. (Instructions for installing found [here](https://wiki.python.org/moin/BeginnersGuide/Download).)
 2. Make sure you have mySQL (both Client and Server) installed and set up on your computer. (Instructions for installing found [here](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/installing.html).)
 
 ***
@@ -18,18 +18,18 @@
        <img src='https://github.com/user-attachments/assets/83fad45c-e787-46ba-be99-41b0c4755961' alt-text="Screenshot of the directory templates, with the file enchanted_circle_map.html highlighted." width=50%>
 
 ## Setting up Python Virtual Environment
-1. In the FireFlight folder (the main folder) using the terminal/PowerShell/command line, create a Python Virtual Environment (venv) folder named '.venv'. This requires proper installation of Python.
-    1. Complete instructions found [here](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/).
-    2. For Windows: In the FireFlight folder, run this command in PowerShell (in the FireFlight folder!): `python -m venv .venv`
-    3. For Mac and Linux: In the FireFlight folder, run this command in your terminal (in the FireFlight folder!): `python3 -m venv .venv`
+1. In the FireFlight folder (the main folder) using the terminal/PowerShell/command line, create a Python Virtual Environment (venv) folder named '.venv'. This requires proper installation of Python. Creation of the virtual environment may take up to one or two minutes.
+    * For Windows: In the FireFlight folder, run this command in PowerShell (in the FireFlight folder!): `python -m venv .venv`
+    * For Mac and Linux: In the FireFlight folder, run this command in your terminal (in the FireFlight folder!): `python3 -m venv .venv`
+    * Complete instructions found [here](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/) if needed.
 2. For Windows systems only!: Run the following command to be able to properly install the packages in later steps: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`. This will make it so that the execution policy for scripts executed on your machine allows remotely signed scripts to be executed (which is not allowed by default). For more information on Windows execution policies, read [here](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.5).
 3. Run the following command in the terminal from the FireFlight folder to activate the virtual environment (venv): 
     - Windows: `.venv\Scripts\Activate`
     - Mac/Linux: `source .venv/bin/activate`
-4. To deactivate the virtual environment (venv) at any point, run this command: `deactivate`.
+* Note: To deactivate the virtual environment (venv) at any point, run this command: `deactivate`.
 
 ## Setting up the MySQL database
-1. Open the MySQL command line client. This requires the proper installation and set up of a MySQL Server. (Detailed instructions found [here](https://dev.mysql.com/doc/mysql-getting-started/en/#mysql-getting-started-connecting) for help opening the command line client.)
+1. Open the MySQL command line client. This requires the proper installation and set up of a MySQL Server. (Detailed instructions found [here](https://dev.mysql.com/doc/mysql-getting-started/en/#mysql-getting-started-connecting) for help opening the command line client.) Ensure that the server is currently running.
 2. Create a new database for the web application to use. **Write down the name of this database now.**
     - Run this command in the MySQL command line client, replacing `database_name` with a name of your choosing: `CREATE DATABASE database_name;`
 3. Create a new user for the web application to access the database from. **Write down the name and password for this user now.**
