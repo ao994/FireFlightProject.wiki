@@ -38,7 +38,7 @@
 
 ## Connecting Django to the database
 1. Open the file `settings.py`, which is in the `mysite` directory.
-2. From lines 103 to 111, you will see a variable named `DATABASES`, with default field values for `NAME`, `USER`, and `PASSWORD`. **Using the database name, user name, and password created in the previous section, replace each of the corresponding variables.**
+2. From lines 103 to 111, you will see a variable named `DATABASES`, with default field values for `NAME`, `USER`, and `PASSWORD`. **Using the database name, user name, and password created in the previous section, replace each of the corresponding variables (keeping the quotation marks).**
      ```
      DATABASES = {
          'default': {
