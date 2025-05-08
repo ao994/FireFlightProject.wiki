@@ -22,8 +22,7 @@
     * For Windows: In the FireFlight folder, run this command in PowerShell (in the FireFlight folder!): `python -m venv .venv`
     * For Mac and Linux: In the FireFlight folder, run this command in your terminal (in the FireFlight folder!): `python3 -m venv .venv`
     * Complete instructions found [here](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/) if needed.
-2. For Windows systems only!: Run the following command to be able to properly install the packages in later steps: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`. This will make it so that the execution policy for scripts executed on your machine allows remotely signed scripts to be executed (which is not allowed by default). For more information on Windows execution policies, read [here](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.5).
-3. Run the following command in the terminal from the FireFlight folder to activate the virtual environment (venv): 
+2. Run the following command in the terminal from the FireFlight folder to activate the virtual environment (venv): 
     - Windows: `.venv\Scripts\Activate`
     - Mac/Linux: `source .venv/bin/activate`
 * Note: To deactivate the virtual environment (venv) at any point, run this command: `deactivate`.
@@ -60,6 +59,7 @@
 ## Installing local dependencies 
 1. In the FireFlight folder (the main folder) using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it).
 2. Once the virtual environment is active, run the following command: `pip install -r requirements.txt`. This will install all the local dependencies needed for FireFlight to run properly into your virtual environment folder. This process make take several minutes to complete.
+* Note for Windows Users: If permission is denied to run remotely signed scripts, see our troubleshooting page.
 
 ## Setting up Django with the database
 More information on Django migrations can be found [here](https://docs.djangoproject.com/en/5.2/topics/migrations/).
