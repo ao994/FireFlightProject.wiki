@@ -11,7 +11,7 @@
 
 ### Did you do:
 
-`python manage.py makemigrations`
+`python manage.py makemigrations map_app`
 
 `python manage.py migrate`
 
