@@ -59,7 +59,7 @@
 ## Installing local dependencies 
 1. In the FireFlight folder (the main folder) using the terminal/PowerShell/command line, activate your virtual environment (see "Setting up Python Virtual Environment" Step 3 for the command to activate it).
 2. Once the virtual environment is active, run the following command: `pip install -r requirements.txt`. This will install all the local dependencies needed for FireFlight to run properly into your virtual environment folder. This process make take several minutes to complete.
-* Note for Windows Users: If permission is denied to run remotely signed scripts, see our troubleshooting page.
+* Note for Windows Users: If permission is denied to run remotely signed scripts, see our [troubleshooting page](https://github.com/ao994/FireFlightProject/wiki/Troubleshooting#permission-is-denied-to-run-remotely-signed-scripts-windows-users-only).
 
 ## Setting up Django with the database
 More information on Django migrations can be found [here](https://docs.djangoproject.com/en/5.2/topics/migrations/).
