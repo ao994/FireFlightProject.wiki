@@ -73,8 +73,9 @@ More information on creating a Django superuser can be found [here](https://docs
 1. In the FireFlight folder (the main folder) using the terminal/PowerShell/command line, activate your virtual environment if it is not already activated (see "Setting up Python Virtual Environment" Step 3 for the command to activate it).
 2. Run the following command: `python manage.py createsuperuser`. This will start the process of creating a superuser.
 3. You will be prompted to enter a username for your new superuser. Enter your desired username, **and write it down now**.
-4. You will then be prompted to enter a password for your new superuser. Enter a secure password **that you will not forget, or write it down now and keep it somewhere safe.**
-5. You will now be prompted to confirm your password. Confirm your password, and the superuser will be created in the database.
+4. You will be prompted to enter an email address. Enter a valid email address, and proceed to the next step.
+5. You will then be prompted to enter a password for your new superuser. Enter a secure password **that you will not forget, or write it down now and keep it somewhere safe.** Note: While typing your password, characters will not appear on the screen for security reasons.
+6. You will now be prompted to confirm your password. Confirm your password, and the superuser will be created in the database.
 
 # Next Steps
 Proceed to [Uploading Data & Manually Generating Maps](https://github.com/ao994/FireFlightProject/wiki/Uploading-Data-&-Manually-Generating-Maps) to populate your newly created MySQL Database and generate the initial map files. This must be done before [Running the Server Locally](https://github.com/ao994/FireFlightProject/wiki/Running-the-Server-Locally) for the first time.
