@@ -1,6 +1,6 @@
 # Official Documentation & Tutorials:
 
-## Django (Website framework):
+## Django(Web framework):
 https://www.djangoproject.com/
 
 ### Django Install and Tutorial:
@@ -15,7 +15,7 @@ https://docs.djangoproject.com/en/5.1/topics/testing/overview/
 ### Storing Secret Keys in Django:
 https://stackoverflow.com/questions/15209978/where-to-store-secret-keys-django
 
-## Bootstrap (CSS Library):
+## Bootstrap(CSS Library):
 https://getbootstrap.com/
 
 ### Bootstrap Tutorial:
