@@ -25,6 +25,7 @@
 2. Run the following command in the terminal from the FireFlight folder to activate the virtual environment (venv): 
     - Windows: `.venv\Scripts\Activate`
     - Mac/Linux: `source .venv/bin/activate`
+3. If the virtual environment is active, you will see `(.venv)` before your current PATH.
 * Note: To deactivate the virtual environment (venv) at any point, run this command: `deactivate`.
 
 ## Setting up the MySQL database
