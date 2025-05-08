@@ -38,6 +38,8 @@ Note: You only need to run this command when uploading new data. Once the data i
 # Next Steps
 Proceed to [Running the Server Locally](https://github.com/ao994/FireFlightProject/wiki/Running-the-Server-Locally) for instructions on how to locally host and access the website.
 
+
+
 ## Optional: Adjusting Data Interpolation with Gaussian Smoothing
 1. Open the files responsible for map generation in the `map_app/management/commands/ directory`:
    - `generate_enchanted_circle_map_all.py (Sigma value is on line 160)` and 
