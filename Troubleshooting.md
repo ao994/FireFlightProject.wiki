@@ -1,5 +1,8 @@
 # Issues and Fixes:
 
+## Permission is denied to run remotely signed scripts (Windows Users Only)
+* Run the following command to be able to properly install the packages for project set-up: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`. This will make it so that the execution policy for scripts executed on your machine allows remotely signed scripts to be executed (which is not allowed by default). For more information on Windows execution policies, read [here](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.5).
+
 ## Database Errors:
 
 ### Is your SQL server running?
