@@ -8,7 +8,7 @@
 # Instructions
 
 ## Populate the Database with Data From CSV File
-Note: You only need to run this command when uploading new data. Once the data is in the database, everything else be handled automatically when visiting the site.
+Note: You only need to run this command when uploading new data. Once the data is in the database, everything else is handled automatically when visiting the site.
 
 1. Ensure the CSV file containing the posterior median, bird species, and grid data is placed in a known directory, such as `Downloads\data.csv`, noting the file's full path.
 * NOTE: If this is the first time entering data into the database, make sure to populate the database with the results data **last** (after the bird and grid data have both been uploaded).
