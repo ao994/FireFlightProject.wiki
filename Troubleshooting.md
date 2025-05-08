@@ -54,4 +54,4 @@
 
 # settings.py Not Being Found:
 
-### Make sure there is copy of settings.py in both the main FireFlight folder, and within the mysite folder.
+### Make sure there is copy of settings.py within the mysite folder.
