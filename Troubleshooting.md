@@ -4,7 +4,7 @@
 * Run the following command to be able to properly install the packages for project set-up: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`. This will make it so that the execution policy for scripts executed on your machine allows remotely signed scripts to be executed (which is not allowed by default). For more information on Windows execution policies, read [here](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.5).
 
 ## Map taking too long to load (longer than 2 minutes):
-* Currently, there is a known problem when generating a map containing Steller's Jay data (and possibly other bird species). This results in the page waiting forever to load the map, even when it has already been generated.
+* Currently, there is a known problem when sometimes generating a map containing Steller's Jay data (and possibly other bird species). This results in the page waiting forever to load the map, even when it has already been generated.
 * Fix: Go to the console window where you are running the website, and **press any key**. The map page should then finish loading.
 
 ## Database Errors:
